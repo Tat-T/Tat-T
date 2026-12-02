@@ -2,7 +2,6 @@
 
 Junior Software Engineer (.NET) with an engineering background.  
 Focused on backend development, databases, and API-driven systems.  
-Interested in international projects and continuous professional growth.
 
 ---
 
